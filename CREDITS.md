@@ -19,5 +19,6 @@
 - **Ruffle 0.7.1** (`ruffle/`, [ruffle.rs](https://ruffle.rs/)): MIT 또는 Apache-2.0 ([licenses/RUFFLE-MIT.txt](licenses/RUFFLE-MIT.txt), [licenses/RUFFLE-APACHE-2.0.txt](licenses/RUFFLE-APACHE-2.0.txt)).
 - **동현랭 실행기:** MIT ([licenses/DONGHYUN-MIT.txt](licenses/DONGHYUN-MIT.txt)).
 - **글꼴:** Black Han Sans, Nanum Gothic Coding, Pretendard — SIL Open Font License 1.1 ([licenses](licenses/)).
+- **띠의 ‘맅’ 글자:** 검은고딕에 없는 글자라, 같은 글꼴의 ㄹ·ㅣ·ㅌ 윤곽을 모아 만든 한 글자짜리 글꼴을 [동현맅](https://github.com/Raspberry-Kim/donghyun-lab25)에서 가져왔다(`fonts/DonghyunRit-Display.woff2`, SIL Open Font License 1.1).
 - **세그먼트 글꼴(상단 띠 글자, DISTANCE·BEST 숫자):** 동현콥이 직접 그렸다. MIT.
 - **포동이 그림** (`assets/podongi.png`): 제공자의 그림이다. 코드의 MIT 라이선스와 따로 보며, 그림의 권리는 제공자에게 있다.
